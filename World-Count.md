@@ -1,5 +1,3 @@
-# World Count
-
 ## World Count Configuration
 Gets the current worlds world count and prints it to the screen. Simple lightweight plugin that updates the world player count each 5 minutes.
 
